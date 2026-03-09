@@ -1,0 +1,50 @@
+:root {
+    --primary: #001a33;
+    --accent: #00cc66;
+    --light: #f4f7f9;
+}
+
+body { font-family: 'Segoe UI', sans-serif; margin: 0; color: #333; background: var(--light); }
+.container { max-width: 1100px; margin: auto; padding: 0 20px; }
+.text-center { text-align: center; }
+
+/* Navegação */
+nav { background: #fff; padding: 20px 0; border-bottom: 1px solid #eee; position: sticky; top: 0; z-index: 100; }
+.nav-flex { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-weight: 800; font-size: 1.5rem; color: var(--primary); }
+.logo span { color: var(--accent); }
+.links a { text-decoration: none; color: #555; margin-left: 25px; font-weight: 600; }
+.links a.active { color: var(--accent); }
+
+/* Hero */
+.hero { padding: 150px 0; color: white; text-align: center; background-size: cover; background-position: center; }
+.hero h1 { font-size: 3rem; margin-bottom: 20px; }
+.btn { background: var(--accent); color: white; padding: 15px 35px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; }
+.btn-outline { background: transparent; border: 2px solid white; margin-left: 10px; }
+
+/* Grids */
+.section-padding { padding: 80px 0; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+.grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+
+.card-problem { background: white; padding: 30px; border-radius: 10px; border-top: 5px solid #ff4444; }
+.card { background: white; padding: 25px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+.s-green { border-top: 8px solid #4CAF50; }
+.s-orange { border-top: 8px solid #FF9800; }
+.s-blue { border-top: 8px solid #2196F3; }
+.s-purple { border-top: 8px solid #9C27B0; }
+
+/* IA Box */
+.ia-box { background: var(--primary); color: white; padding: 40px; border-radius: 15px; margin-top: 50px; }
+.ia-box ul { column-count: 2; }
+
+/* Quem Somos */
+.about-flex { display: flex; gap: 50px; align-items: center; }
+.about-img img { width: 100%; border-radius: 15px; }
+
+/* Contato */
+.contact-card { background: white; padding: 50px; border-radius: 15px; max-width: 600px; margin: auto; }
+input, textarea { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; }
+.btn-full { background: var(--primary); color: white; width: 100%; padding: 15px; border: none; cursor: pointer; border-radius: 5px; font-weight: bold; }
+
+footer { background: #000b14; color: white; text-align: center; padding: 40px; margin-top: 50px; }
